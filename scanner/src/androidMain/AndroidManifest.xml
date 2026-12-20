@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Merged into the app's manifest, so an app using the scanner needs none of these itself. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <!-- Scan-confirmation buzz. A normal permission: granted at install, no prompt. -->
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <!-- Any camera will do, and none is required: without one, the screen says so. -->
+    <uses-feature android:name="android.hardware.camera.any" android:required="false"/>
+
+</manifest>

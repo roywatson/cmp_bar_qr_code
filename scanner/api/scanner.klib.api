@@ -1,0 +1,176 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <cmp_bar_qr_code:scanner>
+final enum class com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat : kotlin/Enum<com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat> { // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat|null[0]
+    enum entry AZTEC // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.AZTEC|null[0]
+    enum entry CODABAR // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.CODABAR|null[0]
+    enum entry CODE_128 // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.CODE_128|null[0]
+    enum entry CODE_39 // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.CODE_39|null[0]
+    enum entry CODE_39_MOD_43 // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.CODE_39_MOD_43|null[0]
+    enum entry CODE_93 // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.CODE_93|null[0]
+    enum entry DATA_MATRIX // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.DATA_MATRIX|null[0]
+    enum entry EAN_13 // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.EAN_13|null[0]
+    enum entry EAN_8 // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.EAN_8|null[0]
+    enum entry GS1_DATABAR // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.GS1_DATABAR|null[0]
+    enum entry GS1_DATABAR_EXPANDED // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.GS1_DATABAR_EXPANDED|null[0]
+    enum entry GS1_DATABAR_LIMITED // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.GS1_DATABAR_LIMITED|null[0]
+    enum entry ITF // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.ITF|null[0]
+    enum entry ITF_14 // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.ITF_14|null[0]
+    enum entry MAXICODE // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.MAXICODE|null[0]
+    enum entry MICRO_PDF_417 // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.MICRO_PDF_417|null[0]
+    enum entry MICRO_QR // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.MICRO_QR|null[0]
+    enum entry PDF_417 // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.PDF_417|null[0]
+    enum entry QR_CODE // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.QR_CODE|null[0]
+    enum entry UPC_A // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.UPC_A|null[0]
+    enum entry UPC_E // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.UPC_E|null[0]
+
+    final val entries // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat> // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat> // com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat.values|values#static(){}[0]
+}
+
+final enum class com.roywatson.cmp_bar_qr_code.scanner/CameraPermission : kotlin/Enum<com.roywatson.cmp_bar_qr_code.scanner/CameraPermission> { // com.roywatson.cmp_bar_qr_code.scanner/CameraPermission|null[0]
+    enum entry Denied // com.roywatson.cmp_bar_qr_code.scanner/CameraPermission.Denied|null[0]
+    enum entry Granted // com.roywatson.cmp_bar_qr_code.scanner/CameraPermission.Granted|null[0]
+    enum entry NotDetermined // com.roywatson.cmp_bar_qr_code.scanner/CameraPermission.NotDetermined|null[0]
+
+    final val entries // com.roywatson.cmp_bar_qr_code.scanner/CameraPermission.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.roywatson.cmp_bar_qr_code.scanner/CameraPermission> // com.roywatson.cmp_bar_qr_code.scanner/CameraPermission.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.roywatson.cmp_bar_qr_code.scanner/CameraPermission // com.roywatson.cmp_bar_qr_code.scanner/CameraPermission.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.roywatson.cmp_bar_qr_code.scanner/CameraPermission> // com.roywatson.cmp_bar_qr_code.scanner/CameraPermission.values|values#static(){}[0]
+}
+
+abstract interface com.roywatson.cmp_bar_qr_code.scanner/CameraPermissionController { // com.roywatson.cmp_bar_qr_code.scanner/CameraPermissionController|null[0]
+    abstract val canAskAgain // com.roywatson.cmp_bar_qr_code.scanner/CameraPermissionController.canAskAgain|{}canAskAgain[0]
+        abstract fun <get-canAskAgain>(): kotlin/Boolean // com.roywatson.cmp_bar_qr_code.scanner/CameraPermissionController.canAskAgain.<get-canAskAgain>|<get-canAskAgain>(){}[0]
+    abstract val status // com.roywatson.cmp_bar_qr_code.scanner/CameraPermissionController.status|{}status[0]
+        abstract fun <get-status>(): com.roywatson.cmp_bar_qr_code.scanner/CameraPermission // com.roywatson.cmp_bar_qr_code.scanner/CameraPermissionController.status.<get-status>|<get-status>(){}[0]
+
+    abstract fun openSettings() // com.roywatson.cmp_bar_qr_code.scanner/CameraPermissionController.openSettings|openSettings(){}[0]
+    abstract suspend fun request(): com.roywatson.cmp_bar_qr_code.scanner/CameraPermission // com.roywatson.cmp_bar_qr_code.scanner/CameraPermissionController.request|request(){}[0]
+}
+
+abstract interface com.roywatson.cmp_bar_qr_code.scanner/ScanFeedback { // com.roywatson.cmp_bar_qr_code.scanner/ScanFeedback|null[0]
+    abstract fun confirm(kotlin/Boolean) // com.roywatson.cmp_bar_qr_code.scanner/ScanFeedback.confirm|confirm(kotlin.Boolean){}[0]
+}
+
+abstract interface com.roywatson.cmp_bar_qr_code.scanner/ScannerSession { // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession|null[0]
+    abstract val results // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession.results|{}results[0]
+        abstract fun <get-results>(): kotlinx.coroutines.flow/Flow<com.roywatson.cmp_bar_qr_code.scanner/Barcode> // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession.results.<get-results>|<get-results>(){}[0]
+    open val cameraError // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession.cameraError|{}cameraError[0]
+        open fun <get-cameraError>(): com.roywatson.cmp_bar_qr_code.scanner/CameraError? // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession.cameraError.<get-cameraError>|<get-cameraError>(){}[0]
+    open val torchAvailable // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession.torchAvailable|{}torchAvailable[0]
+        open fun <get-torchAvailable>(): kotlin/Boolean // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession.torchAvailable.<get-torchAvailable>|<get-torchAvailable>(){}[0]
+
+    abstract var formats // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession.formats|{}formats[0]
+        abstract fun <get-formats>(): kotlin.collections/Set<com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat> // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession.formats.<get-formats>|<get-formats>(){}[0]
+        abstract fun <set-formats>(kotlin.collections/Set<com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat>) // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession.formats.<set-formats>|<set-formats>(kotlin.collections.Set<com.roywatson.cmp_bar_qr_code.scanner.BarcodeFormat>){}[0]
+    abstract var torchOn // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession.torchOn|{}torchOn[0]
+        abstract fun <get-torchOn>(): kotlin/Boolean // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession.torchOn.<get-torchOn>|<get-torchOn>(){}[0]
+        abstract fun <set-torchOn>(kotlin/Boolean) // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession.torchOn.<set-torchOn>|<set-torchOn>(kotlin.Boolean){}[0]
+
+    abstract fun start() // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession.start|start(){}[0]
+    abstract fun stop() // com.roywatson.cmp_bar_qr_code.scanner/ScannerSession.stop|stop(){}[0]
+}
+
+sealed interface com.roywatson.cmp_bar_qr_code.scanner/CameraError { // com.roywatson.cmp_bar_qr_code.scanner/CameraError|null[0]
+    open val cause // com.roywatson.cmp_bar_qr_code.scanner/CameraError.cause|{}cause[0]
+        open fun <get-cause>(): kotlin/Throwable? // com.roywatson.cmp_bar_qr_code.scanner/CameraError.cause.<get-cause>|<get-cause>(){}[0]
+    open val mayBeAccessDenied // com.roywatson.cmp_bar_qr_code.scanner/CameraError.mayBeAccessDenied|{}mayBeAccessDenied[0]
+        open fun <get-mayBeAccessDenied>(): kotlin/Boolean // com.roywatson.cmp_bar_qr_code.scanner/CameraError.mayBeAccessDenied.<get-mayBeAccessDenied>|<get-mayBeAccessDenied>(){}[0]
+
+    final class NoCamera : com.roywatson.cmp_bar_qr_code.scanner/CameraError { // com.roywatson.cmp_bar_qr_code.scanner/CameraError.NoCamera|null[0]
+        constructor <init>(kotlin/Boolean = ...) // com.roywatson.cmp_bar_qr_code.scanner/CameraError.NoCamera.<init>|<init>(kotlin.Boolean){}[0]
+
+        final val mayBeAccessDenied // com.roywatson.cmp_bar_qr_code.scanner/CameraError.NoCamera.mayBeAccessDenied|{}mayBeAccessDenied[0]
+            final fun <get-mayBeAccessDenied>(): kotlin/Boolean // com.roywatson.cmp_bar_qr_code.scanner/CameraError.NoCamera.mayBeAccessDenied.<get-mayBeAccessDenied>|<get-mayBeAccessDenied>(){}[0]
+
+        final fun component1(): kotlin/Boolean // com.roywatson.cmp_bar_qr_code.scanner/CameraError.NoCamera.component1|component1(){}[0]
+        final fun copy(kotlin/Boolean = ...): com.roywatson.cmp_bar_qr_code.scanner/CameraError.NoCamera // com.roywatson.cmp_bar_qr_code.scanner/CameraError.NoCamera.copy|copy(kotlin.Boolean){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.roywatson.cmp_bar_qr_code.scanner/CameraError.NoCamera.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.roywatson.cmp_bar_qr_code.scanner/CameraError.NoCamera.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // com.roywatson.cmp_bar_qr_code.scanner/CameraError.NoCamera.toString|toString(){}[0]
+    }
+
+    final class OpenFailed : com.roywatson.cmp_bar_qr_code.scanner/CameraError { // com.roywatson.cmp_bar_qr_code.scanner/CameraError.OpenFailed|null[0]
+        constructor <init>(kotlin/Throwable? = ..., kotlin/Boolean = ...) // com.roywatson.cmp_bar_qr_code.scanner/CameraError.OpenFailed.<init>|<init>(kotlin.Throwable?;kotlin.Boolean){}[0]
+
+        final val cause // com.roywatson.cmp_bar_qr_code.scanner/CameraError.OpenFailed.cause|{}cause[0]
+            final fun <get-cause>(): kotlin/Throwable? // com.roywatson.cmp_bar_qr_code.scanner/CameraError.OpenFailed.cause.<get-cause>|<get-cause>(){}[0]
+        final val mayBeAccessDenied // com.roywatson.cmp_bar_qr_code.scanner/CameraError.OpenFailed.mayBeAccessDenied|{}mayBeAccessDenied[0]
+            final fun <get-mayBeAccessDenied>(): kotlin/Boolean // com.roywatson.cmp_bar_qr_code.scanner/CameraError.OpenFailed.mayBeAccessDenied.<get-mayBeAccessDenied>|<get-mayBeAccessDenied>(){}[0]
+
+        final fun component1(): kotlin/Throwable? // com.roywatson.cmp_bar_qr_code.scanner/CameraError.OpenFailed.component1|component1(){}[0]
+        final fun component2(): kotlin/Boolean // com.roywatson.cmp_bar_qr_code.scanner/CameraError.OpenFailed.component2|component2(){}[0]
+        final fun copy(kotlin/Throwable? = ..., kotlin/Boolean = ...): com.roywatson.cmp_bar_qr_code.scanner/CameraError.OpenFailed // com.roywatson.cmp_bar_qr_code.scanner/CameraError.OpenFailed.copy|copy(kotlin.Throwable?;kotlin.Boolean){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.roywatson.cmp_bar_qr_code.scanner/CameraError.OpenFailed.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.roywatson.cmp_bar_qr_code.scanner/CameraError.OpenFailed.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // com.roywatson.cmp_bar_qr_code.scanner/CameraError.OpenFailed.toString|toString(){}[0]
+    }
+
+    final class Stopped : com.roywatson.cmp_bar_qr_code.scanner/CameraError { // com.roywatson.cmp_bar_qr_code.scanner/CameraError.Stopped|null[0]
+        constructor <init>(kotlin/Throwable) // com.roywatson.cmp_bar_qr_code.scanner/CameraError.Stopped.<init>|<init>(kotlin.Throwable){}[0]
+
+        final val cause // com.roywatson.cmp_bar_qr_code.scanner/CameraError.Stopped.cause|{}cause[0]
+            final fun <get-cause>(): kotlin/Throwable // com.roywatson.cmp_bar_qr_code.scanner/CameraError.Stopped.cause.<get-cause>|<get-cause>(){}[0]
+
+        final fun component1(): kotlin/Throwable // com.roywatson.cmp_bar_qr_code.scanner/CameraError.Stopped.component1|component1(){}[0]
+        final fun copy(kotlin/Throwable = ...): com.roywatson.cmp_bar_qr_code.scanner/CameraError.Stopped // com.roywatson.cmp_bar_qr_code.scanner/CameraError.Stopped.copy|copy(kotlin.Throwable){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.roywatson.cmp_bar_qr_code.scanner/CameraError.Stopped.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.roywatson.cmp_bar_qr_code.scanner/CameraError.Stopped.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // com.roywatson.cmp_bar_qr_code.scanner/CameraError.Stopped.toString|toString(){}[0]
+    }
+
+    final object InUse : com.roywatson.cmp_bar_qr_code.scanner/CameraError { // com.roywatson.cmp_bar_qr_code.scanner/CameraError.InUse|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.roywatson.cmp_bar_qr_code.scanner/CameraError.InUse.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.roywatson.cmp_bar_qr_code.scanner/CameraError.InUse.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // com.roywatson.cmp_bar_qr_code.scanner/CameraError.InUse.toString|toString(){}[0]
+    }
+}
+
+final class com.roywatson.cmp_bar_qr_code.scanner/Barcode { // com.roywatson.cmp_bar_qr_code.scanner/Barcode|null[0]
+    constructor <init>(com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat, kotlin/String) // com.roywatson.cmp_bar_qr_code.scanner/Barcode.<init>|<init>(com.roywatson.cmp_bar_qr_code.scanner.BarcodeFormat;kotlin.String){}[0]
+
+    final val format // com.roywatson.cmp_bar_qr_code.scanner/Barcode.format|{}format[0]
+        final fun <get-format>(): com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat // com.roywatson.cmp_bar_qr_code.scanner/Barcode.format.<get-format>|<get-format>(){}[0]
+    final val value // com.roywatson.cmp_bar_qr_code.scanner/Barcode.value|{}value[0]
+        final fun <get-value>(): kotlin/String // com.roywatson.cmp_bar_qr_code.scanner/Barcode.value.<get-value>|<get-value>(){}[0]
+
+    final fun component1(): com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat // com.roywatson.cmp_bar_qr_code.scanner/Barcode.component1|component1(){}[0]
+    final fun component2(): kotlin/String // com.roywatson.cmp_bar_qr_code.scanner/Barcode.component2|component2(){}[0]
+    final fun copy(com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat = ..., kotlin/String = ...): com.roywatson.cmp_bar_qr_code.scanner/Barcode // com.roywatson.cmp_bar_qr_code.scanner/Barcode.copy|copy(com.roywatson.cmp_bar_qr_code.scanner.BarcodeFormat;kotlin.String){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.roywatson.cmp_bar_qr_code.scanner/Barcode.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.roywatson.cmp_bar_qr_code.scanner/Barcode.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.roywatson.cmp_bar_qr_code.scanner/Barcode.toString|toString(){}[0]
+}
+
+final val com.roywatson.cmp_bar_qr_code.scanner/CommonFormats // com.roywatson.cmp_bar_qr_code.scanner/CommonFormats|{}CommonFormats[0]
+    final fun <get-CommonFormats>(): kotlin.collections/Set<com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat> // com.roywatson.cmp_bar_qr_code.scanner/CommonFormats.<get-CommonFormats>|<get-CommonFormats>(){}[0]
+final val com.roywatson.cmp_bar_qr_code.scanner/PlatformFormats // com.roywatson.cmp_bar_qr_code.scanner/PlatformFormats|{}PlatformFormats[0]
+    final fun <get-PlatformFormats>(): kotlin.collections/Set<com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat> // com.roywatson.cmp_bar_qr_code.scanner/PlatformFormats.<get-PlatformFormats>|<get-PlatformFormats>(){}[0]
+final val com.roywatson.cmp_bar_qr_code.scanner/QrOnly // com.roywatson.cmp_bar_qr_code.scanner/QrOnly|{}QrOnly[0]
+    final fun <get-QrOnly>(): kotlin.collections/Set<com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat> // com.roywatson.cmp_bar_qr_code.scanner/QrOnly.<get-QrOnly>|<get-QrOnly>(){}[0]
+final val com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_Barcode$stableprop // com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_Barcode$stableprop|#static{}com_roywatson_cmp_bar_qr_code_scanner_Barcode$stableprop[0]
+final val com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_InUse$stableprop // com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_InUse$stableprop|#static{}com_roywatson_cmp_bar_qr_code_scanner_CameraError_InUse$stableprop[0]
+final val com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_NoCamera$stableprop // com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_NoCamera$stableprop|#static{}com_roywatson_cmp_bar_qr_code_scanner_CameraError_NoCamera$stableprop[0]
+final val com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_OpenFailed$stableprop // com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_OpenFailed$stableprop|#static{}com_roywatson_cmp_bar_qr_code_scanner_CameraError_OpenFailed$stableprop[0]
+final val com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_Stopped$stableprop // com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_Stopped$stableprop|#static{}com_roywatson_cmp_bar_qr_code_scanner_CameraError_Stopped$stableprop[0]
+
+final fun (kotlinx.coroutines.flow/Flow<com.roywatson.cmp_bar_qr_code.scanner/Barcode>).com.roywatson.cmp_bar_qr_code.scanner/distinctWithin(kotlin.time/Duration, kotlin.time/TimeSource = ...): kotlinx.coroutines.flow/Flow<com.roywatson.cmp_bar_qr_code.scanner/Barcode> // com.roywatson.cmp_bar_qr_code.scanner/distinctWithin|distinctWithin@kotlinx.coroutines.flow.Flow<com.roywatson.cmp_bar_qr_code.scanner.Barcode>(kotlin.time.Duration;kotlin.time.TimeSource){}[0]
+final fun com.roywatson.cmp_bar_qr_code.scanner/CameraPreview(com.roywatson.cmp_bar_qr_code.scanner/ScannerSession, androidx.compose.ui/Modifier?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.roywatson.cmp_bar_qr_code.scanner/CameraPreview|CameraPreview(com.roywatson.cmp_bar_qr_code.scanner.ScannerSession;androidx.compose.ui.Modifier?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_Barcode$stableprop_getter(): kotlin/Int // com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_Barcode$stableprop_getter|com_roywatson_cmp_bar_qr_code_scanner_Barcode$stableprop_getter(){}[0]
+final fun com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_InUse$stableprop_getter(): kotlin/Int // com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_InUse$stableprop_getter|com_roywatson_cmp_bar_qr_code_scanner_CameraError_InUse$stableprop_getter(){}[0]
+final fun com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_NoCamera$stableprop_getter(): kotlin/Int // com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_NoCamera$stableprop_getter|com_roywatson_cmp_bar_qr_code_scanner_CameraError_NoCamera$stableprop_getter(){}[0]
+final fun com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_OpenFailed$stableprop_getter(): kotlin/Int // com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_OpenFailed$stableprop_getter|com_roywatson_cmp_bar_qr_code_scanner_CameraError_OpenFailed$stableprop_getter(){}[0]
+final fun com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_Stopped$stableprop_getter(): kotlin/Int // com.roywatson.cmp_bar_qr_code.scanner/com_roywatson_cmp_bar_qr_code_scanner_CameraError_Stopped$stableprop_getter|com_roywatson_cmp_bar_qr_code_scanner_CameraError_Stopped$stableprop_getter(){}[0]
+final fun com.roywatson.cmp_bar_qr_code.scanner/rememberCameraPermissionController(androidx.compose.runtime/Composer?, kotlin/Int): com.roywatson.cmp_bar_qr_code.scanner/CameraPermissionController // com.roywatson.cmp_bar_qr_code.scanner/rememberCameraPermissionController|rememberCameraPermissionController(androidx.compose.runtime.Composer?;kotlin.Int){}[0]
+final fun com.roywatson.cmp_bar_qr_code.scanner/rememberScanFeedback(androidx.compose.runtime/Composer?, kotlin/Int): com.roywatson.cmp_bar_qr_code.scanner/ScanFeedback // com.roywatson.cmp_bar_qr_code.scanner/rememberScanFeedback|rememberScanFeedback(androidx.compose.runtime.Composer?;kotlin.Int){}[0]
+final fun com.roywatson.cmp_bar_qr_code.scanner/rememberScannerSession(kotlin.collections/Set<com.roywatson.cmp_bar_qr_code.scanner/BarcodeFormat>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int): com.roywatson.cmp_bar_qr_code.scanner/ScannerSession // com.roywatson.cmp_bar_qr_code.scanner/rememberScannerSession|rememberScannerSession(kotlin.collections.Set<com.roywatson.cmp_bar_qr_code.scanner.BarcodeFormat>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]

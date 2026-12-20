@@ -1,0 +1,11 @@
+// Your Apple development team ID, used for signing. Don't set it here: put
+// TEAM_ID=<your team ID> in Local.xcconfig next to this file. That file is
+// gitignored, so each developer keeps their own.
+TEAM_ID=
+#include? "Local.xcconfig"
+
+PRODUCT_NAME=cmp_bar_qr_code
+PRODUCT_BUNDLE_IDENTIFIER=com.roywatson.cmp_bar_qr_code.cmp_bar_qr_code$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0

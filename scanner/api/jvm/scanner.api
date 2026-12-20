@@ -1,0 +1,169 @@
+public final class com/roywatson/cmp_bar_qr_code/scanner/Barcode {
+	public static final field $stable I
+	public fun <init> (Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;Ljava/lang/String;)V
+	public final fun component1 ()Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;Ljava/lang/String;)Lcom/roywatson/cmp_bar_qr_code/scanner/Barcode;
+	public static synthetic fun copy$default (Lcom/roywatson/cmp_bar_qr_code/scanner/Barcode;Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;Ljava/lang/String;ILjava/lang/Object;)Lcom/roywatson/cmp_bar_qr_code/scanner/Barcode;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFormat ()Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat : java/lang/Enum {
+	public static final field AZTEC Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field CODABAR Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field CODE_128 Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field CODE_39 Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field CODE_39_MOD_43 Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field CODE_93 Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field DATA_MATRIX Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field EAN_13 Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field EAN_8 Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field GS1_DATABAR Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field GS1_DATABAR_EXPANDED Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field GS1_DATABAR_LIMITED Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field ITF Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field ITF_14 Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field MAXICODE Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field MICRO_PDF_417 Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field MICRO_QR Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field PDF_417 Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field QR_CODE Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field UPC_A Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static final field UPC_E Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+	public static fun values ()[Lcom/roywatson/cmp_bar_qr_code/scanner/BarcodeFormat;
+}
+
+public abstract interface class com/roywatson/cmp_bar_qr_code/scanner/CameraError {
+	public fun getCause ()Ljava/lang/Throwable;
+	public fun getMayBeAccessDenied ()Z
+}
+
+public final class com/roywatson/cmp_bar_qr_code/scanner/CameraError$DefaultImpls {
+	public static fun getCause (Lcom/roywatson/cmp_bar_qr_code/scanner/CameraError;)Ljava/lang/Throwable;
+	public static fun getMayBeAccessDenied (Lcom/roywatson/cmp_bar_qr_code/scanner/CameraError;)Z
+}
+
+public final class com/roywatson/cmp_bar_qr_code/scanner/CameraError$InUse : com/roywatson/cmp_bar_qr_code/scanner/CameraError {
+	public static final field $stable I
+	public static final field INSTANCE Lcom/roywatson/cmp_bar_qr_code/scanner/CameraError$InUse;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getCause ()Ljava/lang/Throwable;
+	public fun getMayBeAccessDenied ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/roywatson/cmp_bar_qr_code/scanner/CameraError$NoCamera : com/roywatson/cmp_bar_qr_code/scanner/CameraError {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Z)V
+	public synthetic fun <init> (ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Z
+	public final fun copy (Z)Lcom/roywatson/cmp_bar_qr_code/scanner/CameraError$NoCamera;
+	public static synthetic fun copy$default (Lcom/roywatson/cmp_bar_qr_code/scanner/CameraError$NoCamera;ZILjava/lang/Object;)Lcom/roywatson/cmp_bar_qr_code/scanner/CameraError$NoCamera;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getCause ()Ljava/lang/Throwable;
+	public fun getMayBeAccessDenied ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/roywatson/cmp_bar_qr_code/scanner/CameraError$OpenFailed : com/roywatson/cmp_bar_qr_code/scanner/CameraError {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/Throwable;Z)V
+	public synthetic fun <init> (Ljava/lang/Throwable;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/Throwable;
+	public final fun component2 ()Z
+	public final fun copy (Ljava/lang/Throwable;Z)Lcom/roywatson/cmp_bar_qr_code/scanner/CameraError$OpenFailed;
+	public static synthetic fun copy$default (Lcom/roywatson/cmp_bar_qr_code/scanner/CameraError$OpenFailed;Ljava/lang/Throwable;ZILjava/lang/Object;)Lcom/roywatson/cmp_bar_qr_code/scanner/CameraError$OpenFailed;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getCause ()Ljava/lang/Throwable;
+	public fun getMayBeAccessDenied ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/roywatson/cmp_bar_qr_code/scanner/CameraError$Stopped : com/roywatson/cmp_bar_qr_code/scanner/CameraError {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/Throwable;)V
+	public final fun component1 ()Ljava/lang/Throwable;
+	public final fun copy (Ljava/lang/Throwable;)Lcom/roywatson/cmp_bar_qr_code/scanner/CameraError$Stopped;
+	public static synthetic fun copy$default (Lcom/roywatson/cmp_bar_qr_code/scanner/CameraError$Stopped;Ljava/lang/Throwable;ILjava/lang/Object;)Lcom/roywatson/cmp_bar_qr_code/scanner/CameraError$Stopped;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getCause ()Ljava/lang/Throwable;
+	public fun getMayBeAccessDenied ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/roywatson/cmp_bar_qr_code/scanner/CameraPermission : java/lang/Enum {
+	public static final field Denied Lcom/roywatson/cmp_bar_qr_code/scanner/CameraPermission;
+	public static final field Granted Lcom/roywatson/cmp_bar_qr_code/scanner/CameraPermission;
+	public static final field NotDetermined Lcom/roywatson/cmp_bar_qr_code/scanner/CameraPermission;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/roywatson/cmp_bar_qr_code/scanner/CameraPermission;
+	public static fun values ()[Lcom/roywatson/cmp_bar_qr_code/scanner/CameraPermission;
+}
+
+public abstract interface class com/roywatson/cmp_bar_qr_code/scanner/CameraPermissionController {
+	public abstract fun getCanAskAgain ()Z
+	public abstract fun getStatus ()Lcom/roywatson/cmp_bar_qr_code/scanner/CameraPermission;
+	public abstract fun openSettings ()V
+	public abstract fun request (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class com/roywatson/cmp_bar_qr_code/scanner/FlowsKt {
+	public static final fun distinctWithin-8Mi8wO0 (Lkotlinx/coroutines/flow/Flow;JLkotlin/time/TimeSource;)Lkotlinx/coroutines/flow/Flow;
+	public static synthetic fun distinctWithin-8Mi8wO0$default (Lkotlinx/coroutines/flow/Flow;JLkotlin/time/TimeSource;ILjava/lang/Object;)Lkotlinx/coroutines/flow/Flow;
+}
+
+public final class com/roywatson/cmp_bar_qr_code/scanner/ModelKt {
+	public static final fun getCommonFormats ()Ljava/util/Set;
+	public static final fun getQrOnly ()Ljava/util/Set;
+}
+
+public final class com/roywatson/cmp_bar_qr_code/scanner/Permission_jvmKt {
+	public static final fun rememberCameraPermissionController (Landroidx/compose/runtime/Composer;I)Lcom/roywatson/cmp_bar_qr_code/scanner/CameraPermissionController;
+}
+
+public abstract interface class com/roywatson/cmp_bar_qr_code/scanner/ScanFeedback {
+	public abstract fun confirm (Z)V
+}
+
+public final class com/roywatson/cmp_bar_qr_code/scanner/ScanFeedback_jvmKt {
+	public static final fun rememberScanFeedback (Landroidx/compose/runtime/Composer;I)Lcom/roywatson/cmp_bar_qr_code/scanner/ScanFeedback;
+}
+
+public abstract interface class com/roywatson/cmp_bar_qr_code/scanner/ScannerSession {
+	public fun getCameraError ()Lcom/roywatson/cmp_bar_qr_code/scanner/CameraError;
+	public abstract fun getFormats ()Ljava/util/Set;
+	public abstract fun getResults ()Lkotlinx/coroutines/flow/Flow;
+	public fun getTorchAvailable ()Z
+	public abstract fun getTorchOn ()Z
+	public abstract fun setFormats (Ljava/util/Set;)V
+	public abstract fun setTorchOn (Z)V
+	public abstract fun start ()V
+	public abstract fun stop ()V
+}
+
+public final class com/roywatson/cmp_bar_qr_code/scanner/ScannerSession$DefaultImpls {
+	public static fun getCameraError (Lcom/roywatson/cmp_bar_qr_code/scanner/ScannerSession;)Lcom/roywatson/cmp_bar_qr_code/scanner/CameraError;
+	public static fun getTorchAvailable (Lcom/roywatson/cmp_bar_qr_code/scanner/ScannerSession;)Z
+}
+
+public final class com/roywatson/cmp_bar_qr_code/scanner/Scanner_jvmKt {
+	public static final fun CameraPreview (Lcom/roywatson/cmp_bar_qr_code/scanner/ScannerSession;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V
+	public static final fun rememberScannerSession (Ljava/util/Set;Landroidx/compose/runtime/Composer;II)Lcom/roywatson/cmp_bar_qr_code/scanner/ScannerSession;
+}
+
+public final class com/roywatson/cmp_bar_qr_code/scanner/ZxingMappingKt {
+	public static final fun getPlatformFormats ()Ljava/util/Set;
+}
+
